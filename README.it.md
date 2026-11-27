@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Life%20in%20Tasca&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Beni%2C%20documenti%20e%20scadenze%20sempre%20in%20tasca&descSize=18&descAlignY=58" alt="Life in Tasca" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=LifeDesk&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Beni%2C%20documenti%20e%20scadenze%20in%20un%20unico%20posto&descSize=18&descAlignY=58" alt="LifeDesk" width="100%" />
 </p>
 
 <p align="center"><a href="README.md">🇬🇧 English</a> · <b>🇮🇹 Italiano</b></p>
